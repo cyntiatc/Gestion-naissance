@@ -1,7 +1,10 @@
+import { Outlet } from "react-router";
 function App() {
   return (
     <>
-      <main>Gestion de naissances</main>
+      <main className="bg-gray-200 min-h-screen">
+        <Outlet />
+      </main>
     </>
   );
 }
