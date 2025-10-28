@@ -10,6 +10,12 @@ function Home() {
         >
           Déclarations
         </Link>
+        <Link
+          to={"/private/requests"}
+          className="border border-blue-600 ml-2 py-3 rounded-md px-6 text-blue-600 hover:bg-blue-600 hover:text-white"
+        >
+          Demandes
+        </Link>
       </article>
     </section>
   );

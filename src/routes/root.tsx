@@ -3,6 +3,7 @@ import App from "../App";
 import PrivateLayout from "../layouts/PrivateLayout";
 import Declarations from "../pages/Declarations";
 import Home from "../pages/Home";
+import Demandes from "../pages/Demandes";
 
 const router = createBrowserRouter([
   {
@@ -20,6 +21,10 @@ const router = createBrowserRouter([
           {
             path: "declarations",
             element: <Declarations />,
+          },
+          {
+            path: "requests",
+            element: <Demandes />,
           },
         ],
       },

@@ -1,14 +1,15 @@
 import { Link } from "react-router";
-import { NAV_LINKS } from "../../utils/data";
+import { NAV_LINKS } from "../../utils";
 function Nav() {
   return (
     <nav className="bg-white z-10 shadow-md justify-between w-56 fixed flex flex-col top-0 left-0 bottom-0">
       <Link
-        to={"/private/declartions"}
-        className="bg-blue-600 text-white py-2 text-xl text-center uppercase font-extrabold"
+        to={"/private/declarations"}
+        className="bg-blue-600 text-white py-4 text-xl text-center uppercase font-extrabold"
       >
         Les nouvelles vies
       </Link>
+
       <ul>
         {NAV_LINKS.map(({ to, label }, index) => (
           <li
