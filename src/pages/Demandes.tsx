@@ -1,9 +1,18 @@
-import { DEMANDES } from "../utils/requests";
-import { getStatutColor } from "../utils";
-import { getStatutLabel } from "../utils";
-import { formatDate } from "../utils";
+import { getStatutColor } from "@/utils";
+import { getStatutLabel } from "@/utils";
+import { formatDate } from "@/utils";
+import { useEffect, useState } from "react";
 
 function Demandes() {
+  const [requests, setRequests] = useState([]);
+  const getDemandes = async () => {
+    const response = await fetch("http://localhost:8080/requests");
+    const data = await response.json();
+    setRequests(data);
+  };
+  useEffect(() => {
+    getDemandes();
+  }, []);
   return (
     <div className="bg-white shadow-md rounded-md">
       <article className="grid grid-cols-11 items-center ">
@@ -21,7 +30,7 @@ function Demandes() {
 
         <span className={`p-2`}>Statut</span>
       </article>
-      {DEMANDES.map((item, index) => (
+      {requests.map((item, index) => (
         <article
           key={item.id}
           className={`grid grid-cols-11 items-center border-t border-gray-300 ${

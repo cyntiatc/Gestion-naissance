@@ -1,5 +1,5 @@
 import { Outlet, useLocation } from "react-router";
-import Nav from "../components/nav/Nav";
+import Nav from "@/components/nav/Nav";
 //pl-64 c'est pour que le contenu de gauche qui est fixe ne cahe pas le conetenu de droite
 function PrivateLayout() {
   //c’est un hook qui donne des informations sur l’URL actuelle.
