@@ -6,6 +6,23 @@ import { useEffect, useState } from "react";
 function useDeclarations() {
   const [declarations, setDeclarations] = useState<Declaration[]>([]);
   const [statusOrder, setStatusOrder] = useState(1);
+  const [dateOrder, setDateOrder] = useState(1);
+  const sortByDate = () => {
+    const sortedDeclarations = declarations.sort(
+      (itemOne: Declaration, itemTwo: Declaration) => {
+        const { registered: itemOneDate } = itemOne;
+        const { registered: itemTwoDate } = itemTwo;
+        const jsDateOne = itemOneDate.split(" ")[0];
+        const jsDateTwo = itemTwoDate.split(" ")[0];
+        const result =
+          new Date(jsDateOne).getTime() - new Date(jsDateTwo).getTime();
+
+        setDateOrder(dateOrder * -1);
+        return result * dateOrder;
+      }
+    );
+    setDeclarations([...sortedDeclarations]);
+  };
   const sortByStatus = () => {
     const sortedDeclarations = declarations.sort(
       (itemOne: Declaration, itemTwo: Declaration) => {
@@ -31,7 +48,7 @@ function useDeclarations() {
     getDeclaration();
   }, []);
 
-  return { declarations, sortByStatus };
+  return { declarations, sortByStatus, sortByDate };
 }
 
 export { useDeclarations };
