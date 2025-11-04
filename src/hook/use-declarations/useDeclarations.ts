@@ -1,10 +1,14 @@
 import { search } from "@/service";
 import type { Declaration } from "@/type/Declaration";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 //l' objectif de créer notre propre hook est de séparer la partie traiteme
 // nt de la partie affichage de notre composant de maniere à ce que la partie affichage reste dans le composant et la partie traitement dans notre propre hook que nou avons créer
 function useDeclarations() {
+  const filterRef = useRef<any>();
   const [declarations, setDeclarations] = useState<Declaration[]>([]);
+  const [filteredDeclarations, setFilteredDeclarations] = useState<
+    Declaration[]
+  >([]);
   const [statusOrder, setStatusOrder] = useState(1);
   const [dateOrder, setDateOrder] = useState(1);
   const sortByDate = () => {
@@ -40,6 +44,23 @@ function useDeclarations() {
     );
     setDeclarations([...sortedDeclarations]);
   };
+  const filterDeclarations = () => {
+    const filter = filterRef.current.value || "";
+    if (filter.length >= 2) {
+      const filteredDeclarations = declarations.filter((item) => {
+        const {
+          child: { firstName, lastName },
+        } = item;
+        return (
+          firstName.toLowerCase().indexOf(filter.toLowerCase()) > -1 ||
+          lastName.toLowerCase().includes(filter.toLowerCase())
+        );
+      });
+      setFilteredDeclarations([...filteredDeclarations]);
+    } else {
+      setFilteredDeclarations([...declarations]);
+    }
+  };
   const getDeclaration = async () => {
     const data = await search("declarations"); //declaration ici est une url //les données viennent de la methode service
     setDeclarations(data);
@@ -48,7 +69,14 @@ function useDeclarations() {
     getDeclaration();
   }, []);
 
-  return { declarations, sortByStatus, sortByDate };
+  return {
+    declarations,
+    sortByStatus,
+    filterRef,
+    sortByDate,
+    filterDeclarations,
+    filteredDeclarations,
+  };
 }
 
 export { useDeclarations };

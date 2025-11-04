@@ -12,8 +12,13 @@ function DeclarationsItems(props: Props) {
   return (
     <>
       <article className="grid  grid-cols-12 items-center">
-        <button type="button" onClick={() => sortByDate()} className={`p-2`}>
+        <button
+          type="button"
+          onClick={() => sortByDate()}
+          className={`p-2 flex justify-between items-center `}
+        >
           Date
+          <BiSort />
         </button>
         <span className={`p-2 col-span-2`}>Enfant</span>
         <span className={`p-2`}>Date de Nais</span>
