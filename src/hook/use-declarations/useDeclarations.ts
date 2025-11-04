@@ -5,6 +5,24 @@ import { useEffect, useState } from "react";
 // nt de la partie affichage de notre composant de maniere à ce que la partie affichage reste dans le composant et la partie traitement dans notre propre hook que nou avons créer
 function useDeclarations() {
   const [declarations, setDeclarations] = useState<Declaration[]>([]);
+  const [statusOrder, setStatusOrder] = useState(1);
+  const sortByStatus = () => {
+    const sortedDeclarations = declarations.sort(
+      (itemOne: Declaration, itemTwo: Declaration) => {
+        const { statut: itemOneStatus } = itemOne;
+        const { statut: itemTwoStatus } = itemTwo;
+        let result = 0;
+        if (itemOneStatus > itemTwoStatus) {
+          result = 1;
+        } else if (itemOneStatus < itemTwoStatus) {
+          result = -1;
+        }
+        setStatusOrder(statusOrder * -1);
+        return result * statusOrder;
+      }
+    );
+    setDeclarations([...sortedDeclarations]);
+  };
   const getDeclaration = async () => {
     const data = await search("declarations"); //declaration ici est une url //les données viennent de la methode service
     setDeclarations(data);
@@ -13,7 +31,7 @@ function useDeclarations() {
     getDeclaration();
   }, []);
 
-  return { declarations };
+  return { declarations, sortByStatus };
 }
 
 export { useDeclarations };
