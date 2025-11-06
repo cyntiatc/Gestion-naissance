@@ -4,4 +4,5 @@ export type Profile = {
   firstName: string;
   lastName: string;
   birthDate?: string;
+  birthTime?: string;
 };

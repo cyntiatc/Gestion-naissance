@@ -1,1 +1,37 @@
 @import "tailwindcss";
+/*Un plugin qui fournit une réinitialisation de base pour les styles de formulaire qui rend les éléments de formulaire faciles à remplacer avec des utilitaires*/
+/*Ici on applique des classes Tailwind directement via apply */
+/*@layer base est une couche de style globale dans Tailwind.
+Elle sert à personnaliser les styles de base des éléments HTML (comme input, button, etc.) sans écraser les utilitaires Tailwind*/
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+label {
+  @apply font-medium w-full text-gray-700 block;
+}
+.form-field {
+  @apply mt-3;
+}
+button[type="submit"] {
+  @apply block bg-blue-600 text-white text-center w-full hover:bg-blue-800 my-2  rounded-lg py-2;
+}
+@layer base {
+  input[type="text"],
+  input[type="password"],
+  input[type="email"],
+  input[type="number"],
+  input[type="url"],
+  input[type="date"],
+  input[type="datetime-local"],
+  input[type="month"],
+  input[type="week"],
+  input[type="time"],
+  input[type="search"],
+  input[type="tel"],
+  input[type="checkbox"],
+  input[type="radio"],
+  select,
+  select[multiple],
+  textarea {
+    @apply border border-gray-300 rounded-lg w-full focus:border-blue-400;
+  }
+}
