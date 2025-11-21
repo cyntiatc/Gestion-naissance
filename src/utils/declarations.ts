@@ -4,7 +4,7 @@ const DECLARATIONS = [
     picture: "http://placehold.it/32x32",
     comment:
       "ut consectetur aute consequat ex ex ullamco eiusmod officia tempor",
-    statut: "ONGOING",
+    status: "ONGOING",
     registered: "2022-09-17T12:11:08 -02:00",
     child: {
       gender: "female",
@@ -40,7 +40,7 @@ const DECLARATIONS = [
     id: "68f89a882ade8010b47fc29b",
     picture: "http://placehold.it/32x32",
     comment: "amet officia ea aliquip cupidatat sint id non cillum sunt",
-    statut: "ONGOING",
+    status: "ONGOING",
     registered: "2021-07-17T03:59:23 -02:00",
     child: {
       gender: "female",
@@ -76,7 +76,7 @@ const DECLARATIONS = [
     id: "68f89a88aae95a75e1c9c3ba",
     picture: "http://placehold.it/32x32",
     comment: "do id in velit excepteur Lorem enim ad quis excepteur",
-    statut: "NEW",
+    status: "NEW",
     registered: "2022-12-15T02:26:52 -01:00",
     child: {
       gender: "female",
@@ -113,7 +113,7 @@ const DECLARATIONS = [
     picture: "http://placehold.it/32x32",
     comment:
       "excepteur et officia voluptate occaecat aute adipisicing adipisicing ullamco proident",
-    statut: "ONGOING",
+    status: "ONGOING",
     registered: "2023-01-06T03:12:15 -01:00",
     child: {
       gender: "male",
@@ -150,7 +150,7 @@ const DECLARATIONS = [
     picture: "http://placehold.it/32x32",
     comment:
       "aliquip deserunt sint non cupidatat ex consequat laboris quis veniam",
-    statut: "NEW",
+    status: "NEW",
     registered: "2025-09-25T08:45:14 -02:00",
     child: {
       gender: "male",
@@ -187,7 +187,7 @@ const DECLARATIONS = [
     picture: "http://placehold.it/32x32",
     comment:
       "commodo nostrud aliquip sint labore adipisicing qui nisi sint esse",
-    statut: "VALIDED",
+    status: "VALIDED",
     registered: "2015-09-22T09:16:14 -02:00",
     child: {
       gender: "female",
@@ -224,7 +224,7 @@ const DECLARATIONS = [
     picture: "http://placehold.it/32x32",
     comment:
       "consectetur nulla nostrud qui magna magna eiusmod cupidatat ad in",
-    statut: "NEW",
+    status: "NEW",
     registered: "2019-08-30T09:49:53 -02:00",
     child: {
       gender: "male",
@@ -260,7 +260,7 @@ const DECLARATIONS = [
     id: "68f89a8857b242a90b9768b3",
     picture: "http://placehold.it/32x32",
     comment: "esse aute Lorem sit adipisicing id commodo mollit amet nostrud",
-    statut: "NEW",
+    status: "NEW",
     registered: "2019-11-29T08:19:39 -01:00",
     child: {
       gender: "female",
@@ -296,7 +296,7 @@ const DECLARATIONS = [
     id: "68f89a882814755fbf731e56",
     picture: "http://placehold.it/32x32",
     comment: "anim id in dolor pariatur incididunt eiusmod enim deserunt qui",
-    statut: "REJECTED",
+    status: "REJECTED",
     registered: "2020-09-07T09:04:14 -02:00",
     child: {
       gender: "female",
@@ -333,7 +333,7 @@ const DECLARATIONS = [
     picture: "http://placehold.it/32x32",
     comment:
       "minim esse laborum pariatur qui deserunt exercitation et amet esse",
-    statut: "NEW",
+    status: "NEW",
     registered: "2023-10-17T09:35:56 -02:00",
     child: {
       gender: "female",
@@ -369,7 +369,7 @@ const DECLARATIONS = [
     id: "68f89a8801e8db5d98f3a5eb",
     picture: "http://placehold.it/32x32",
     comment: "ad quis dolor in sint est cillum ex id duis",
-    statut: "NEW",
+    status: "NEW",
     registered: "2014-06-01T09:11:01 -02:00",
     child: {
       gender: "male",
@@ -406,7 +406,7 @@ const DECLARATIONS = [
     picture: "http://placehold.it/32x32",
     comment:
       "voluptate adipisicing ullamco anim duis et fugiat fugiat incididunt sunt",
-    statut: "NEW",
+    status: "NEW",
     registered: "2017-01-15T12:47:43 -01:00",
     child: {
       gender: "male",
@@ -442,7 +442,7 @@ const DECLARATIONS = [
     id: "68f89a886b2cbe38d18d1644",
     picture: "http://placehold.it/32x32",
     comment: "labore duis consequat eiusmod nulla ea ad commodo eiusmod ut",
-    statut: "REJECTED",
+    status: "REJECTED",
     registered: "2019-03-12T02:24:49 -01:00",
     child: {
       gender: "male",
@@ -479,7 +479,7 @@ const DECLARATIONS = [
     picture: "http://placehold.it/32x32",
     comment:
       "fugiat duis exercitation adipisicing aute laboris cillum occaecat ea veniam",
-    statut: "NEW",
+    status: "NEW",
     registered: "2020-07-30T09:03:41 -02:00",
     child: {
       gender: "male",
@@ -516,7 +516,7 @@ const DECLARATIONS = [
     picture: "http://placehold.it/32x32",
     comment:
       "et excepteur ullamco mollit voluptate ad tempor cillum labore nostrud",
-    statut: "VALIDED",
+    status: "VALIDED",
     registered: "2020-06-16T10:46:14 -02:00",
     child: {
       gender: "female",
@@ -552,7 +552,7 @@ const DECLARATIONS = [
     id: "68f89a882071352e49990bab",
     picture: "http://placehold.it/32x32",
     comment: "ipsum ex proident ipsum labore excepteur veniam ea in ad",
-    statut: "NEW",
+    status: "NEW",
     registered: "2018-12-26T12:51:24 -01:00",
     child: {
       gender: "female",
@@ -588,7 +588,7 @@ const DECLARATIONS = [
     id: "68f89a88138e6f35bb3c128b",
     picture: "http://placehold.it/32x32",
     comment: "nisi tempor veniam eu non minim enim consequat est non",
-    statut: "VALIDED",
+    status: "VALIDED",
     registered: "2016-06-22T07:19:04 -02:00",
     child: {
       gender: "female",
@@ -624,7 +624,7 @@ const DECLARATIONS = [
     id: "68f89a8887827762fac3f697",
     picture: "http://placehold.it/32x32",
     comment: "deserunt fugiat irure eu qui ex dolor ex eiusmod commodo",
-    statut: "ONGOING",
+    status: "ONGOING",
     registered: "2018-12-18T06:28:35 -01:00",
     child: {
       gender: "female",
@@ -661,7 +661,7 @@ const DECLARATIONS = [
     picture: "http://placehold.it/32x32",
     comment:
       "consectetur et cupidatat laborum cupidatat officia incididunt sint nostrud adipisicing",
-    statut: "ONGOING",
+    status: "ONGOING",
     registered: "2016-09-21T09:51:40 -02:00",
     child: {
       gender: "male",

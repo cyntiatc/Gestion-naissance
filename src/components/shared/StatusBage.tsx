@@ -1,12 +1,13 @@
 import { getStatutColor, getStatutLabel } from "@/utils";
 type Props = {
-  statut: string;
+  status: string;
 };
 
-function StatusBage({ statut }: Props) {
+function StatusBage({ status }: Props) {
+  console.log("statut recu:", status);
   return (
-    <span className={` p-2 text-center ${getStatutColor(statut)}`}>
-      {getStatutLabel(statut)}
+    <span className={` p-2 text-center ${getStatutColor(status)}`}>
+      {getStatutLabel(status)}
     </span>
   );
 }

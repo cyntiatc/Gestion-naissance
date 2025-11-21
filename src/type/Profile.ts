@@ -3,6 +3,6 @@ export type Profile = {
   eyeColor?: string;
   firstName: string;
   lastName: string;
-  birthDate?: string;
-  birthTime?: string;
+  email: string;
+  phone: string;
 };

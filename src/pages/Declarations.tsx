@@ -5,11 +5,12 @@ import { Link } from "react-router";
 function Declarations() {
   const {
     declarations,
+    filteredDeclarations,
     sortByStatus,
     filterRef,
     sortByDate,
     filterDeclarations,
-    filteredDeclarations,
+    updateStatus,
   } = useDeclarations();
   return (
     <>
@@ -33,8 +34,11 @@ function Declarations() {
       <div className=" bg-white shadow-md rounded-md ">
         <DeclarationsItems
           declarations={
-            filteredDeclarations.length ? filteredDeclarations : declarations
+            filteredDeclarations && filteredDeclarations.length
+              ? filteredDeclarations
+              : declarations
           }
+          updateStatus={updateStatus}
           sortByStatus={sortByStatus}
           sortByDate={sortByDate}
         />

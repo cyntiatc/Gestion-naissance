@@ -1,5 +1,5 @@
-const getStatutColor = (statut: string) => {
-  switch (statut) {
+const getStatutColor = (status: string) => {
+  switch (status) {
     case "NEW":
       return "bg-blue-400 text-blue-600 text-center";
     case "ONGOING":
@@ -13,8 +13,8 @@ const getStatutColor = (statut: string) => {
   }
 };
 
-const getStatutLabel = (statut: string) => {
-  switch (statut) {
+const getStatutLabel = (status: string) => {
+  switch (status) {
     case "NEW":
       return "Nouveau";
     case "ONGOING":
@@ -27,4 +27,5 @@ const getStatutLabel = (statut: string) => {
       return "";
   }
 };
-export { getStatutColor, getStatutLabel };
+const STATUS = ["NEW", "ONGOING", "VALIDED", "REJECTED"];
+export { getStatutColor, getStatutLabel, STATUS };
